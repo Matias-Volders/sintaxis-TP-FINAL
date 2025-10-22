@@ -1,0 +1,5 @@
+inicio
+  repetir
+    a := a - 1;
+  hasta (a == 0);
+fin

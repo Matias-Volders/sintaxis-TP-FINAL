@@ -1,0 +1,5 @@
+inicio
+  a := 3.5;
+  b := 1.5;
+  escribir(a + b);
+fin

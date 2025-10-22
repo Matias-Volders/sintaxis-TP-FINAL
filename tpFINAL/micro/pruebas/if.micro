@@ -1,0 +1,6 @@
+inicio
+  a := 5;
+  si (a < 10) entonces
+    escribir(a);
+  fin;
+fin

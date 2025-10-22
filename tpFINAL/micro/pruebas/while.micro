@@ -1,0 +1,5 @@
+inicio
+  mientras (a < 5) hacer
+    a := a + 1;
+  finmientras;
+fin
